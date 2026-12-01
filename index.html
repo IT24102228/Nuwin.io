@@ -252,7 +252,7 @@
                                 <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
                             </svg>
                         </a>
-                        <a href="mailto:nuwinyasarawelgama@yahoo.com" aria-label="Email Nuwin Welgama" class="p-3 rounded-xl glass-card text-slate-700 dark:text-slate-300 hover:text-cyan-500 dark:hover:text-cyan-400 transition-colors" title="nuwinyasarawelgama@yahoo.com">
+                        <a href="mailto:nuwinyasarawelgama@yahoo.com" aria-label="Email Nuwin Yasara" class="p-3 rounded-xl glass-card text-slate-700 dark:text-slate-300 hover:text-cyan-500 dark:hover:text-cyan-400 transition-colors" title="nuwinyasarawelgama@yahoo.com">
                             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
                             </svg>
@@ -261,8 +261,35 @@
                     </div>
                 </div>
 
-                <!-- Right Column: Developer & Data Scientist Terminal Card -->
-                <div class="lg:col-span-5">
+                <!-- Right Column: Profile Photo & Developer Snapshot Card -->
+                <div class="lg:col-span-5 space-y-5">
+                    <!-- Profile Photo Card -->
+                    <div class="glass-card rounded-2xl p-4 sm:p-5 flex items-center gap-4 sm:gap-5 relative overflow-hidden">
+                        <div class="relative w-20 h-20 sm:w-24 sm:h-24 rounded-2xl p-0.5 bg-gradient-to-br from-cyan-400 via-teal-400 to-indigo-600 shrink-0 shadow-lg shadow-cyan-500/20">
+                            <div class="w-full h-full rounded-[14px] overflow-hidden bg-slate-100 dark:bg-navy-900 flex items-center justify-center relative">
+                                <img
+                                    src="images/profile.jpg"
+                                    alt="Welgamage Nuwin Yasara Welgama"
+                                    class="w-full h-full object-cover object-top"
+                                    onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+                                >
+                                <div class="hidden w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-cyan-500/20 to-indigo-600/20 text-center p-1">
+                                    <span class="font-mono font-bold text-lg text-cyan-600 dark:text-cyan-400">NY</span>
+                                    <span class="font-mono text-[9px] text-slate-500 dark:text-slate-400 leading-tight">images/profile.jpg</span>
+                                </div>
+                            </div>
+                            <span class="absolute -bottom-1 -right-1 w-4 h-4 rounded-full bg-emerald-500 ring-2 ring-white dark:ring-navy-900" title="Available for Opportunities"></span>
+                        </div>
+                        <div class="min-w-0 space-y-1">
+                            <div class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-md bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 font-mono text-[10px] font-semibold">
+                                SLIIT &bull; UCSC BIT
+                            </div>
+                            <h3 class="font-bold text-base sm:text-lg text-slate-900 dark:text-white truncate">Nuwin Yasara Welgama</h3>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 leading-snug">Data Science Specialist &amp; Full-Stack Software Developer</p>
+                        </div>
+                    </div>
+
+                    <!-- Developer & Data Scientist Terminal Card -->
                     <div class="glass-card rounded-2xl p-6 sm:p-7 relative overflow-hidden">
                         <div class="absolute top-0 right-0 w-32 h-32 bg-gradient-to-bl from-cyan-500/20 to-transparent rounded-bl-full pointer-events-none"></div>
                         
@@ -302,7 +329,7 @@
                                 <div class="text-[11px] text-slate-500 dark:text-slate-400">Projects Built</div>
                             </div>
                             <div class="p-2.5 rounded-xl bg-slate-100/80 dark:bg-white/5">
-                                <div class="font-mono text-lg sm:text-xl font-bold text-teal-600 dark:text-teal-400">8+</div>
+                                <div class="font-mono text-lg sm:text-xl font-bold text-teal-600 dark:text-teal-400">10+</div>
                                 <div class="text-[11px] text-slate-500 dark:text-slate-400">Certifications</div>
                             </div>
                         </div>
@@ -799,26 +826,52 @@
                     <p class="text-sm text-slate-600 dark:text-slate-400">Aquinas College of Higher Studies</p>
                 </div>
 
-                <!-- Item 4: Esoft Metro Campus -->
-                <div class="relative glass-card rounded-2xl p-6 space-y-3">
-                    <span class="absolute -left-[33px] sm:-left-[41px] top-7 w-4 h-4 rounded-full bg-slate-400 dark:bg-slate-600 ring-4 ring-slate-50 dark:ring-navy-950"></span>
-                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <!-- Item 4: Diploma in Software Engineering (Separated) -->
+                <div class="relative glass-card rounded-2xl p-6">
+                    <span class="absolute -left-[33px] sm:-left-[41px] top-7 w-4 h-4 rounded-full bg-sky-500 ring-4 ring-slate-50 dark:ring-navy-950"></span>
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-1">
                         <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">Diploma in Software Engineering</h3>
                         <span class="font-mono text-xs px-3 py-1 rounded-full bg-slate-200/80 dark:bg-white/10 text-slate-700 dark:text-slate-300 w-fit">2022 – 2023</span>
                     </div>
                     <p class="text-sm text-slate-600 dark:text-slate-400">Esoft Metro Campus</p>
-                    <div class="pt-2 border-t border-slate-200/70 dark:border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
-                        <span class="text-sm font-medium text-slate-800 dark:text-slate-200">Diploma in Information Technology &amp; Diploma in English</span>
-                        <span class="font-mono text-xs text-slate-500 dark:text-slate-400">2021 – 2022</span>
-                    </div>
                 </div>
 
-                <!-- Item 5: Taxila Central College -->
+                <!-- Item 5: Diploma in Information Technology (Separated) -->
+                <div class="relative glass-card rounded-2xl p-6">
+                    <span class="absolute -left-[33px] sm:-left-[41px] top-7 w-4 h-4 rounded-full bg-indigo-400 ring-4 ring-slate-50 dark:ring-navy-950"></span>
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-1">
+                        <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">Diploma in Information Technology</h3>
+                        <span class="font-mono text-xs px-3 py-1 rounded-full bg-slate-200/80 dark:bg-white/10 text-slate-700 dark:text-slate-300 w-fit">2021 – 2022</span>
+                    </div>
+                    <p class="text-sm text-slate-600 dark:text-slate-400">Esoft Metro Campus</p>
+                </div>
+
+                <!-- Item 6: Diploma in English (Separated) -->
+                <div class="relative glass-card rounded-2xl p-6">
+                    <span class="absolute -left-[33px] sm:-left-[41px] top-7 w-4 h-4 rounded-full bg-teal-400 ring-4 ring-slate-50 dark:ring-navy-950"></span>
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-1">
+                        <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">Diploma in English</h3>
+                        <span class="font-mono text-xs px-3 py-1 rounded-full bg-slate-200/80 dark:bg-white/10 text-slate-700 dark:text-slate-300 w-fit">2021 – 2022</span>
+                    </div>
+                    <p class="text-sm text-slate-600 dark:text-slate-400">Esoft Metro Campus</p>
+                </div>
+
+                <!-- Item 7: G.C.E. Advanced Level (Separated) -->
+                <div class="relative glass-card rounded-2xl p-6">
+                    <span class="absolute -left-[33px] sm:-left-[41px] top-7 w-4 h-4 rounded-full bg-slate-400 dark:bg-slate-500 ring-4 ring-slate-50 dark:ring-navy-950"></span>
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-1">
+                        <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">G.C.E. Advanced Level (A/L) Examination</h3>
+                        <span class="font-mono text-xs px-3 py-1 rounded-full bg-slate-200/80 dark:bg-white/10 text-slate-700 dark:text-slate-300 w-fit">2023</span>
+                    </div>
+                    <p class="text-sm text-slate-600 dark:text-slate-400">Taxila Central College, Horana</p>
+                </div>
+
+                <!-- Item 8: G.C.E. Ordinary Level (Separated) -->
                 <div class="relative glass-card rounded-2xl p-6">
                     <span class="absolute -left-[33px] sm:-left-[41px] top-7 w-4 h-4 rounded-full bg-slate-400 dark:bg-slate-600 ring-4 ring-slate-50 dark:ring-navy-950"></span>
                     <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-1">
-                        <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">G.C.E. Advanced Level (2023) &amp; Ordinary Level (2020)</h3>
-                        <span class="font-mono text-xs px-3 py-1 rounded-full bg-slate-200/80 dark:bg-white/10 text-slate-700 dark:text-slate-300 w-fit">2020 – 2023</span>
+                        <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">G.C.E. Ordinary Level (O/L) Examination</h3>
+                        <span class="font-mono text-xs px-3 py-1 rounded-full bg-slate-200/80 dark:bg-white/10 text-slate-700 dark:text-slate-300 w-fit">2020</span>
                     </div>
                     <p class="text-sm text-slate-600 dark:text-slate-400">Taxila Central College, Horana</p>
                 </div>
@@ -837,7 +890,10 @@
                 <!-- Issuer Filter Tabs -->
                 <div class="flex flex-wrap gap-2 no-print" role="tablist" aria-label="Filter certifications by issuer">
                     <button type="button" data-cert-filter="all" class="cert-filter-btn active px-4 py-2 rounded-xl text-xs font-semibold bg-cyan-500 text-white shadow-md shadow-cyan-500/20 transition-all">
-                        All (8)
+                        All (10)
+                    </button>
+                    <button type="button" data-cert-filter="microsoft" class="cert-filter-btn px-4 py-2 rounded-xl text-xs font-semibold glass-card text-slate-700 dark:text-slate-300 hover:text-cyan-500 transition-all">
+                        Microsoft Learn (2)
                     </button>
                     <button type="button" data-cert-filter="uom" class="cert-filter-btn px-4 py-2 rounded-xl text-xs font-semibold glass-card text-slate-700 dark:text-slate-300 hover:text-cyan-500 transition-all">
                         Univ. of Moratuwa (2)
@@ -852,7 +908,47 @@
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-                <!-- Cert 1: UoM Python -->
+                <!-- Cert 1: Microsoft Power BI - Get started building with Power BI -->
+                <div data-cert-issuer="microsoft" class="cert-card glass-card rounded-2xl p-5 flex flex-col justify-between space-y-4">
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between">
+                            <div class="w-9 h-9 rounded-xl bg-sky-500/15 text-sky-600 dark:text-sky-400 flex items-center justify-center">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </div>
+                            <span class="px-2 py-0.5 rounded-md font-mono text-[10px] font-semibold bg-sky-500/10 text-sky-600 dark:text-sky-400">Microsoft</span>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-sm text-slate-900 dark:text-white">Get started building with Power BI</h3>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Microsoft Learn</p>
+                        </div>
+                    </div>
+                    <button type="button" onclick="openCertModal('Get started building with Power BI', 'Microsoft Learn', 'certificates/powerbi-get-started-building.pdf', 'https://learn.microsoft.com/api/achievements/share/en-us/NuwinYasaraWelgama-3157/32W2GASH?sharingId=8E60505CE36DAC2B', 'pdf')" class="no-print w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-slate-100 dark:bg-white/5 hover:bg-sky-500 hover:text-white text-xs font-semibold text-sky-600 dark:text-sky-400 transition-colors">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
+                        <span>View Certificate</span>
+                    </button>
+                </div>
+
+                <!-- Cert 2: Microsoft Power BI - Get Data in Power BI -->
+                <div data-cert-issuer="microsoft" class="cert-card glass-card rounded-2xl p-5 flex flex-col justify-between space-y-4">
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between">
+                            <div class="w-9 h-9 rounded-xl bg-sky-500/15 text-sky-600 dark:text-sky-400 flex items-center justify-center">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </div>
+                            <span class="px-2 py-0.5 rounded-md font-mono text-[10px] font-semibold bg-sky-500/10 text-sky-600 dark:text-sky-400">Microsoft</span>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-sm text-slate-900 dark:text-white">Get Data in Power BI</h3>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Microsoft Learn</p>
+                        </div>
+                    </div>
+                    <button type="button" onclick="openCertModal('Get Data in Power BI', 'Microsoft Learn', 'certificates/powerbi-get-data.pdf', 'https://learn.microsoft.com/api/achievements/share/en-us/NuwinYasaraWelgama-3157/8MFM3SRW?sharingId=8E60505CE36DAC2B', 'pdf')" class="no-print w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-slate-100 dark:bg-white/5 hover:bg-sky-500 hover:text-white text-xs font-semibold text-sky-600 dark:text-sky-400 transition-colors">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
+                        <span>View Certificate</span>
+                    </button>
+                </div>
+
+                <!-- Cert 3: UoM Python -->
                 <div data-cert-issuer="uom" class="cert-card glass-card rounded-2xl p-5 flex flex-col justify-between space-y-4">
                     <div class="space-y-3">
                         <div class="flex items-center justify-between">
@@ -872,7 +968,7 @@
                     </button>
                 </div>
 
-                <!-- Cert 2: UoM Web Design -->
+                <!-- Cert 4: UoM Web Design -->
                 <div data-cert-issuer="uom" class="cert-card glass-card rounded-2xl p-5 flex flex-col justify-between space-y-4">
                     <div class="space-y-3">
                         <div class="flex items-center justify-between">
@@ -892,7 +988,7 @@
                     </button>
                 </div>
 
-                <!-- Cert 3: Kaggle Intro to ML -->
+                <!-- Cert 5: Kaggle Intro to ML -->
                 <div data-cert-issuer="kaggle" class="cert-card glass-card rounded-2xl p-5 flex flex-col justify-between space-y-4">
                     <div class="space-y-3">
                         <div class="flex items-center justify-between">
@@ -912,7 +1008,7 @@
                     </button>
                 </div>
 
-                <!-- Cert 4: Kaggle Intro to Programming -->
+                <!-- Cert 6: Kaggle Intro to Programming -->
                 <div data-cert-issuer="kaggle" class="cert-card glass-card rounded-2xl p-5 flex flex-col justify-between space-y-4">
                     <div class="space-y-3">
                         <div class="flex items-center justify-between">
@@ -932,7 +1028,7 @@
                     </button>
                 </div>
 
-                <!-- Cert 5: Kaggle Intro to SQL -->
+                <!-- Cert 7: Kaggle Intro to SQL -->
                 <div data-cert-issuer="kaggle" class="cert-card glass-card rounded-2xl p-5 flex flex-col justify-between space-y-4">
                     <div class="space-y-3">
                         <div class="flex items-center justify-between">
@@ -952,7 +1048,7 @@
                     </button>
                 </div>
 
-                <!-- Cert 6: Kaggle Advanced SQL -->
+                <!-- Cert 8: Kaggle Advanced SQL -->
                 <div data-cert-issuer="kaggle" class="cert-card glass-card rounded-2xl p-5 flex flex-col justify-between space-y-4">
                     <div class="space-y-3">
                         <div class="flex items-center justify-between">
@@ -972,7 +1068,7 @@
                     </button>
                 </div>
 
-                <!-- Cert 7: Kaggle AI Ethics -->
+                <!-- Cert 9: Kaggle AI Ethics -->
                 <div data-cert-issuer="kaggle" class="cert-card glass-card rounded-2xl p-5 flex flex-col justify-between space-y-4">
                     <div class="space-y-3">
                         <div class="flex items-center justify-between">
@@ -992,7 +1088,7 @@
                     </button>
                 </div>
 
-                <!-- Cert 8: Aquinas College -->
+                <!-- Cert 10: Aquinas College -->
                 <div data-cert-issuer="aquinas" class="cert-card glass-card rounded-2xl p-5 flex flex-col justify-between space-y-4">
                     <div class="space-y-3">
                         <div class="flex items-center justify-between">
@@ -1002,11 +1098,11 @@
                             <span class="px-2 py-0.5 rounded-md font-mono text-[10px] font-semibold bg-amber-500/10 text-amber-600 dark:text-amber-400">Aquinas</span>
                         </div>
                         <div>
-                            <h3 class="font-bold text-sm text-slate-900 dark:text-white">Certificate in Spoken English for Professional Excellence Beginner Level</h3>
+                            <h3 class="font-bold text-sm text-slate-900 dark:text-white">Spoken English Professional Excellence</h3>
                             <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Aquinas College of Higher Studies</p>
                         </div>
                     </div>
-                    <button type="button" onclick="openCertModal('Certificate in Spoken English for Professional Excellence Beginner Level', 'Aquinas College of Higher Studies', 'certificates/aquinas-spoken-english.pdf', '#certifications', 'pdf')" class="no-print w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-slate-100 dark:bg-white/5 hover:bg-amber-500 hover:text-white text-xs font-semibold text-amber-600 dark:text-amber-400 transition-colors">
+                    <button type="button" onclick="openCertModal('Certificate in Spoken English Professional Excellence', 'Aquinas College of Higher Studies', 'certificates/aquinas-spoken-english.pdf', '#certifications', 'pdf')" class="no-print w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-slate-100 dark:bg-white/5 hover:bg-amber-500 hover:text-white text-xs font-semibold text-amber-600 dark:text-amber-400 transition-colors">
                         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
                         <span>View Certificate</span>
                     </button>
@@ -1357,7 +1453,7 @@
                 });
             });
 
-            // 5c. Interactive Certificate Modal Viewer (supports images for Kaggle/Aquinas & PDFs for UoM)
+            // 5c. Interactive Certificate Modal Viewer (supports images for Kaggle/Aquinas & PDFs for UoM/Microsoft)
             const certModal = document.getElementById('cert-modal');
             const closeCertModalBtn = document.getElementById('close-cert-modal');
             const certModalTitle = document.getElementById('cert-modal-title');
